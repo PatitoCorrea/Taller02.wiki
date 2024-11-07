@@ -2,7 +2,8 @@ En este documento voy a describir paso a paso cada 1 de los procesos o herramien
 
 **Paso 1:** Clonar (git clone) el repositorio usando GIT Bash
 
-![image](https://github.com/user-attachments/assets/a51d5824-add2-402f-82e4-c21c05d766e5)
+<img width="576" alt="Captura de pantalla 2024-11-07 a la(s) 11 08 10 a  m" src="https://github.com/user-attachments/assets/41ed87b8-2637-4f42-aa96-3e86dc455af3">
+
 
 **Paso 2:** Crear un proyecto con el IDE de programación Netbeans, llamado proyecto01, el proyecto debe ser ubicado en la carpeta creada mediante el proceso de clonación.
 
@@ -102,7 +103,8 @@ git commit -a -m "tercer commit, trabajando con Git y GitHubClassroom"
 
 git push
 
-![image](https://github.com/user-attachments/assets/4497a592-de03-4fa7-8238-10517bb58fa9)
+<img width="577" alt="Captura de pantalla 2024-11-07 a la(s) 11 06 13 a  m" src="https://github.com/user-attachments/assets/ebf61c3a-7ea8-425e-9d2c-600f27aef06e">
+
 
 
 **Paso 22:** Verificar que el repositorio en su cuenta de github esté actualizado.
