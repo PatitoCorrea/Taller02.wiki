@@ -38,7 +38,8 @@ git commit -a -m "primer commit"
 
 git push
 
-![image](https://github.com/user-attachments/assets/2b458611-8805-4c25-93cf-de2b9ced4329)
+<img width="551" alt="Captura de pantalla 2024-11-07 a la(s) 11 12 25 a  m" src="https://github.com/user-attachments/assets/98d521de-eaf2-4538-833d-8f454b6fb919">
+
 
 
 **Paso 9:** Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
@@ -49,9 +50,6 @@ Ejemplo de Java
 Manejado desde GitHub
 Versionado a través de Git
 Creado por <ubicar su usuario de github>
-
-![image](https://github.com/user-attachments/assets/238452d0-5b4d-4ef3-a512-5d95c710ec38)
-
 
 **Paso 11:** Ejecutar el comando
 
@@ -67,7 +65,8 @@ git commit -a -m "segundo commit"
 
 git push
 
-![image](https://github.com/user-attachments/assets/9d936cf1-3550-4d8c-bc50-22da2dd3c80d)
+<img width="564" alt="Captura de pantalla 2024-11-07 a la(s) 11 14 57 a  m" src="https://github.com/user-attachments/assets/50e577c0-c340-4ecf-a88c-22106f75d651">
+
 
 **Paso 14:** Verificar que el repositorio en su cuenta de github esté actualizado
 
